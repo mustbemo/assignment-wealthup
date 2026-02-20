@@ -30,9 +30,12 @@ export function FinancialIndependence() {
           </p>
         </div>
       </div>
-      <p className="absolute top-24 left-[225px] m-0 -translate-x-1/2 -translate-y-1/2 whitespace-nowrap bg-[#00BA00] px-2 py-1 text-[10px] font-semibold text-white rounded-md">
-        ✨ 27 years sooner!
-      </p>
+      <div className="absolute top-24 left-[162px] -translate-y-1/2 flex items-center">
+        <p className="m-0 whitespace-nowrap bg-[#00BA00] px-2 py-1 text-[10px] font-semibold text-white rounded-l-md">
+          ✨ 27 years sooner!
+        </p>
+        <div className="w-0 h-0 border-t-11 border-t-transparent border-b-11 border-b-transparent border-l-11 border-l-[#00BA00]"></div>
+      </div>
       <div className="mt-2 grid grid-cols-2 gap-3"></div>
     </article>
   );
