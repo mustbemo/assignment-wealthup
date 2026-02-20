@@ -1,19 +1,70 @@
 @import "tailwindcss";
 
-:root {
-  --page-background: #dce2e8;
-  --text-color: #4a6987;
+@theme inline {
+  --color-navy: #1B2559;
+  --color-page-bg: #EEF2F7;
+  --font-sans: var(--font-inter);
+  
+  /* Primary text colors */
+  --color-text-primary: #4f6f95;
+  --color-text-primary-dark: #294F7C;
+  --color-text-heading-dark: #3a5f8c;
+  --color-text-muted: #6f88a4;
+  --color-text-light: #8392a5;
+  
+  /* Score and gauge colors */
+  --color-score-text: #4d6d93;
+  --color-score-number: #ff5f5f;
+  --color-score-label: #5a6e89;
+  
+  /* Background colors */
+  --color-bg-gauge: #f2f4f7;
+  
+  /* Border colors */
+  --color-border-light: #d8e1ea;
+  --color-border-locked: #d8e2ed;
+  
+  /* Button and accent colors */
+  --color-button-text-disabled: #f8fbff;
+  --color-focus-ring: #4d84c4;
+  
+  /* Badge colors */
+  --color-badge-success: #2b8e49;
+  --color-badge-success-bg: #daf7df;
+  --color-badge-success-border: #c6e9d0;
+  --color-badge-success-icon: #219653;
+  --color-badge-points-bg: #d8f5da;
+  --color-badge-points-text: #47a75d;
+  
+  /* Step card colors */
+  --color-step-critical: #f15f65;
+  --color-step-label-muted: #9eaebf;
+  --color-step-text: #6c84a1;
+  --color-step-text-muted: #91a2b6;
+  --color-step-border-dashed: #bac9d9;
+  
+  /* Financial independence colors */
+  --color-fi-label: #7990a9;
+  --color-fi-description: #90a1b4;
+  
+  /* Fund card colors */
+  --color-fund-return: #6abf75;
+  --color-fund-border: #c7d7ea;
+  --color-fund-border-inner: #d5dce6;
+  
+  /* Button variant colors */
+  --color-button-selected-border: #79a7d8;
+  --color-button-selected-bg: #e8f2fd;
+  --color-button-selected-text: #3e6b98;
+  --color-button-default-border: #ccd8e5;
+  --color-button-default-text: #7c90a8;
+  
+  /* Icon colors */
+  --color-icon-spark: #3a6ca0;
+  --color-icon-lock: #8f9ead;
 }
 
 body {
-  margin: 0;
-  font-family: var(--font-ui-sans), sans-serif;
-  background: var(--page-background);
-  color: var(--text-color);
-}
-
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
+  background-color: var(--color-page-bg);
+  color: var(--color-navy);
 }

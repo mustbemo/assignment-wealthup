@@ -1,17 +1,15 @@
 import type { Metadata } from "next";
-import { Nunito_Sans } from "next/font/google";
+import { Inter } from "next/font/google";
 import "./globals.css";
 
-const nunitoSans = Nunito_Sans({
-  weight: ["400", "500", "600", "700", "800"],
-  display: "swap",
-  variable: "--font-ui-sans",
+const inter = Inter({
+  variable: "--font-inter",
   subsets: ["latin"],
 });
 
 export const metadata: Metadata = {
-  title: "Wealthup Dashboard",
-  description: "Personalized financial roadmap and score insights.",
+  title: "WealthUp - Financial Dashboard",
+  description: "Your personalized financial wellness score and roadmap",
 };
 
 export default function RootLayout({
@@ -21,7 +19,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${nunitoSans.variable} antialiased`}>
+      <body className={`${inter.variable} font-sans antialiased`}>
         {children}
       </body>
     </html>
